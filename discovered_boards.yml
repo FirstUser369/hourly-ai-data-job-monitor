@@ -60,9 +60,6 @@ boards:
   slug: netlify
   company: Netlify
 - ats: greenhouse
-  slug: figma
-  company: Figma
-- ats: greenhouse
   slug: reddit
   company: Reddit
 - ats: lever
@@ -101,6 +98,9 @@ boards:
 - ats: smartrecruiters
   slug: external-referrals
   company: Avery Dennison
+- ats: greenhouse
+  slug: figma
+  company: Figma
 - ats: ashby
   slug: replit
   company: Replit
