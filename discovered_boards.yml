@@ -9,6 +9,9 @@ boards:
   slug: anyscale
   company: Anyscale
 - ats: ashby
+  slug: runway-ml
+  company: Runway
+- ats: ashby
   slug: suno
   company: Suno
 - ats: ashby
@@ -54,9 +57,6 @@ boards:
   slug: cloudflare
   company: Cloudflare
 - ats: greenhouse
-  slug: grafanalabs
-  company: Grafana Labs
-- ats: greenhouse
   slug: vercel
   company: Vercel
 - ats: greenhouse
@@ -101,6 +101,9 @@ boards:
 - ats: smartrecruiters
   slug: external-referrals
   company: Avery Dennison
+- ats: greenhouse
+  slug: grafanalabs
+  company: Grafana Labs
 - ats: greenhouse
   slug: figma
   company: Figma
